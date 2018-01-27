@@ -1,6 +1,6 @@
 ## 目次
-- [.github利用方法](.github利用方法)
-- [.gitignore利用方法](.gitignore利用方法)
+- [.github利用方法](#.github利用方法)
+- [.gitignore利用方法](#.gitignore利用方法)
 
 
 ### .github利用方法
