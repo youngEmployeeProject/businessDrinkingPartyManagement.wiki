@@ -2,6 +2,7 @@ Welcome to the businessDrinkingPartyManagement wiki!
 
 - [Wiki利用方法](#wiki利用方法)
 - [Wikiの追加・更新について](#wikiの追加更新について)
+- [GitHub全体でわからないことがあったら](github全体でわからないことがあったら)
 
 
 ### Wiki利用方法
@@ -11,3 +12,5 @@ Welcome to the businessDrinkingPartyManagement wiki!
 基本的に自由に追加や更新をして頂いて構いません。自動でバックアップもとっています。<br>
 なお、[Code](../)のファイルは簡単には更新できないようになっています。更新を要望する場合は[Pull requests](../pulls)を宜しくお願いします。
 
+### GitHub全体でわからないことがあったら
+初心の内は使い方などわかるはずがないです。私でさえ、常日頃からシステム更新がかかるGitHubについていくのは大変です。
