@@ -2,7 +2,7 @@ Welcome to the businessDrinkingPartyManagement wiki!
 
 - [Wiki利用方法](#wiki利用方法)
 - [Wikiの追加・更新について](#wikiの追加更新について)
-- [GitHub全体でわからないことがあったら](github全体でわからないことがあったら)
+- [GitHub全体でわからないことがあったら](#github全体でわからないことがあったら)
 
 
 ### Wiki利用方法
