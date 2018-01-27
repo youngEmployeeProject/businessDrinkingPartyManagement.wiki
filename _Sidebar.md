@@ -3,6 +3,7 @@
 
 ### 使い方説明
 - [[Projects|Projects]]
+- [[権限について|Authority]]
 
 ### 注意事項
 - [[入社年度における役割について|The-role-in-the-year-of-employment]]
