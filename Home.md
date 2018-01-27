@@ -15,5 +15,7 @@ Welcome to the businessDrinkingPartyManagement wiki!
 <br>
 
 ### GitHub全体でわからないことがあったら
-初心の内は使い方などわかるはずがないです。私でさえ、常日頃からシステム更新がかかるGitHubについていくのは大変です。
+初心の内は使い方などわかるはずがないです。私でさえ、常日頃からシステム更新がかかるGitHubについていくのは大変です。<br>
+それを考慮し`Slack`環境や以下のチャット環境を設けました。是非ご利用ください。<br>
+https://github.com/orgs/youngEmployeeProject/teams/firstandsecondyearemployeeonly
 <br>
