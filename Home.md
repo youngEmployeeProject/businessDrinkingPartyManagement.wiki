@@ -9,3 +9,5 @@ Welcome to the businessDrinkingPartyManagement wiki!
 
 ### Wikiの追加・更新について
 基本的に自由に追加や更新をして頂いて構いません。自動でバックアップもとっています。<br>
+
+https://github.com/youngEmployeeProject/businessDrinkingPartyManagement/wiki
