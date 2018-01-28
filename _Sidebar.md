@@ -2,6 +2,7 @@
 - [[Wikiホーム|Home]]
 
 ### 使い方説明
+- [[Issues|Issues]]
 - [[Projects|Projects]]
 - [[権限について|Authority]]
 
