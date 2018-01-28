@@ -2,8 +2,8 @@
 - [[Wikiホーム|Home]]
 
 ### 使い方説明
-- [[Issues|Issues]]
 - [[Projects|Projects]]
+- [[リンクの貼り方|How-to-paste-links]]
 - [[権限について|Authority]]
 
 ### 注意事項
