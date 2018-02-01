@@ -3,6 +3,7 @@
 
 ### 使い方説明
 - [[Projects|Projects]]
+- [[伝助の利用方法|How-to-use-Densuke]]
 - [[リンクの貼り方|How-to-paste-links]]
 - [[権限について|Authority]]
 
